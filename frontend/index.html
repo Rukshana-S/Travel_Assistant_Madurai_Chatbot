@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Madurai Travel Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-brand">🏛️ Madurai Travel Guide</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#places">Places</a></li>
+      <li><a href="#food">Food</a></li>
+      <li><a href="#nature">Nature</a></li>
+      <li><a href="#festivals">Festivals</a></li>
+      <li><a href="#contact">Reviews</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle theme">
+      <i class="fas fa-sun" id="themeIcon"></i>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <img
+      src="https://t4.ftcdn.net/jpg/05/02/70/43/360_F_502704383_aRNoCa5y96HcSQyqjGZwq3ZQuumijANE.jpg"
+      class="hero-bg-img"
+      alt="Madurai"
+    />
+    <div class="hero-content">
+      <span class="hero-badge">✦ Explore Madurai</span>
+      <h1>Welcome to Madurai</h1>
+      <p>Madurai is a major city in Tamil Nadu, located on the banks of River Vaigai. One of the oldest continuously inhabited cities in the world, it has been a major settlement for over two millennia and is closely associated with the Tamil language and culture.</p>
+      <div class="hero-btns">
+        <a href="#places" class="btn-primary">Explore Places</a>
+        <a href="#contact" class="btn-outline">Contact Us</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://www.birdsholiday.com/media/packages/7f8f864fb1ae2347d079e923aa84b18d.jpg" alt="Madurai Temple"/>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <span class="section-badge">About</span>
+      <h2>The City That Never Sleeps</h2>
+      <p>Welcome to Madurai — formerly known by its colonial name <strong>Madura</strong>. Often referred to as <strong>"Thoonga Nagaram"</strong>, meaning "the city that never sleeps", and the <strong>'Athens of the East'</strong> — a city where history breathes through ancient temples and bustling streets.</p>
+      <p>Known for its spiritual charm and dynamic culture, Madurai has been a beacon of Tamil heritage for over 2,500 years. It is also an important industrial and educational hub in South Tamil Nadu, home to various automobile, rubber, chemical and granite manufacturing industries.</p>
+      <div class="about-stats">
+        <div class="stat"><h3>2500+</h3><p>Years of History</p></div>
+        <div class="stat"><h3>44th</h3><p>Most Populous City in India</p></div>
+        <div class="stat"><h3>3rd</h3><p>Largest City in Tamil Nadu</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLACES TO VISIT -->
+  <section class="blog-section" id="places">
+    <div class="section-header">
+      <span class="section-badge">Explore</span>
+      <h2>Places to Visit</h2>
+      <p>Iconic landmarks and hidden gems of Madurai</p>
+    </div>
+    <div class="blog-grid">
+
+      <div class="card" data-id="meenakshi" data-type="place">
+        <img src="https://travelsetu.com/apps/uploads/new_destinations_photos/destination/2023/12/21/a87540ce5aa169669e49bad274149709_1000x1000.jpg" alt="Meenakshi Temple"/>
+        <div class="card-body">
+          <span class="tag">Spiritual</span>
+          <h3>Meenakshi Amman Temple</h3>
+          <p>Step into the enchanting Meenakshi Amman Temple, a marvel of Dravidian architecture adorned with intricate sculptures.</p>
+          <button class="read-more" onclick="openModal('meenakshi','place')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="nayakkar" data-type="place">
+        <img src="https://i.ytimg.com/vi/4YLDvh8wvmQ/sddefault.jpg" alt="Thirumalai Nayakkar Mahal"/>
+        <div class="card-body">
+          <span class="tag">History</span>
+          <h3>Thirumalai Nayakkar Mahal</h3>
+          <p>A spectacular testament to Madurai's royal history, boasting majestic pillars, stunning domes, and intricate Indo-Saracenic detailing.</p>
+          <button class="read-more" onclick="openModal('nayakkar','place')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="gandhi" data-type="place">
+        <img src="https://www.mkgandhi.org/images/madurai%20museum.jpg" alt="Gandhi Museum"/>
+        <div class="card-body">
+          <span class="tag">History</span>
+          <h3>Gandhi Memorial Museum</h3>
+          <p>Inaugurated by PM Jawaharlal Nehru on 15 April 1959, this museum preserves the legacy of the Mahatma.</p>
+          <button class="read-more" onclick="openModal('gandhi','place')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="keeladi" data-type="place">
+        <img src="https://media.assettype.com/outlooktraveller/2024-04/4516854d-3477-4f71-aaab-110ed8313df6/keeladi_musuem_1.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true" alt="Keeladi"/>
+        <div class="card-body">
+          <span class="tag">Archaeology</span>
+          <h3>Keeladi</h3>
+          <p>A significant archaeological site revealing insights into the ancient Sangam-era civilization dating back to 6th century BCE.</p>
+          <button class="read-more" onclick="openModal('keeladi','place')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="alagar" data-type="place">
+        <img src="https://live.staticflickr.com/4504/37467464386_5d5ef4b5cb_b.jpg" alt="Alagar Kovil"/>
+        <div class="card-body">
+          <span class="tag">Spiritual</span>
+          <h3>Alagar Kovil</h3>
+          <p>A famous temple dedicated to Lord Vishnu, known here as Kallazhagar, nestled amidst the scenic Alagar Hills.</p>
+          <button class="read-more" onclick="openModal('alagar','place')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="kutladampatti" data-type="place">
+        <img src="https://i.ytimg.com/vi/SeLPXv_9HVQ/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC6CF53UGi0FeMTgC1i7nhC8Jd84Q" alt="Kutladampatti Falls"/>
+        <div class="card-body">
+          <span class="tag">Nature</span>
+          <h3>Kutladampatti Falls</h3>
+          <p>A beautiful waterfall located in the village of Kutladampatti near Vadipatti, falling from a height of 27 metres.</p>
+          <button class="read-more" onclick="openModal('kutladampatti','place')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAMOUS DISHES -->
+  <section class="blog-section alt-bg" id="food">
+    <div class="section-header">
+      <span class="section-badge">Cuisine</span>
+      <h2>Famous Dishes</h2>
+      <p>Taste the flavours that define Madurai</p>
+    </div>
+    <div class="blog-grid">
+
+      <div class="card" data-id="jigarthanda" data-type="food">
+        <img src="https://i0.wp.com/cookingfromheart.com/wp-content/uploads/2019/04/Jigarthanda-7.jpg?resize=720%2C540&ssl=1" alt="Jigarthanda"/>
+        <div class="card-body">
+          <span class="tag food-tag">Food</span>
+          <h3>Jigarthanda</h3>
+          <p>A popular, unique, and refreshing drink originating from Madurai. The name "Jigarthanda" literally translates to "cooling the heart" in Tamil.</p>
+          <button class="read-more" onclick="openModal('jigarthanda','food')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="bunparotta" data-type="food">
+        <img src="https://www.mistay.in/travel-blog/content/images/2022/11/BunParotta.jpg" alt="Bun Parotta"/>
+        <div class="card-body">
+          <span class="tag food-tag">Food</span>
+          <h3>Bun Parotta</h3>
+          <p>A layered, flaky flatbread served with spicy curry, often accompanied by a dollop of butter or a sprinkle of sugar.</p>
+          <button class="read-more" onclick="openModal('bunparotta','food')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="mallipoidly" data-type="food">
+        <img src="https://images.yourstory.com/cs/7/6f8dcd00-2d6d-11e9-aa97-9329348d4c3e/Untitled_design_(2)1564466136190.png" alt="Mallipo Idly"/>
+        <div class="card-body">
+          <span class="tag food-tag">Food</span>
+          <h3>Mallipo Idly</h3>
+          <p>A signature dish from Madurai — idly infused with the sweetness of mallipoo, a fragrant syrup made from jaggery and ghee.</p>
+          <button class="read-more" onclick="openModal('mallipoidly','food')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="karidosa" data-type="food">
+        <img src="https://images.slurrp.com/prod/articles/wo7tn1tzwb.webp" alt="Kari Dosa"/>
+        <div class="card-body">
+          <span class="tag food-tag">Food</span>
+          <h3>Kari Dosa</h3>
+          <p>A thin, crispy dosa wrapped around a flavorful, spicy mutton or chicken curry — a beloved Madurai specialty.</p>
+          <button class="read-more" onclick="openModal('karidosa','food')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="muttonchukka" data-type="food">
+        <img src="https://www.lekhafoods.com/media/1051277/virudhunagar-mutton-sukka.jpg" alt="Mutton Chukka"/>
+        <div class="card-body">
+          <span class="tag food-tag">Food</span>
+          <h3>Mutton Chukka</h3>
+          <p>Slow-cooked mutton to tender perfection with rich, intense flavor. Often served with idlis, dosas, or parotta.</p>
+          <button class="read-more" onclick="openModal('muttonchukka','food')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NATURE & SCENIC SPOTS -->
+  <section class="blog-section" id="nature">
+    <div class="section-header">
+      <span class="section-badge">Nature</span>
+      <h2>Nature & Scenic Spots</h2>
+      <p>Serene escapes around the city</p>
+    </div>
+    <div class="blog-grid two-col">
+
+      <div class="card">
+        <img src="https://w0.peakpx.com/wallpaper/784/838/HD-wallpaper-kalpaalam-bridge-vaigai-river-madurai.jpg" alt="Vaigai River"/>
+        <div class="card-body">
+          <span class="tag nature-tag">Nature</span>
+          <h3>Vaigai River</h3>
+          <p>Relax by the tranquil Vaigai River, which flows gracefully through the city. It originates in Varusanadu Hills and passes through the towns of Theni, Madurai and Ramanathapuram — the lifeline of the city.</p>
+          <button class="read-more">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://th-i.thgim.com/public/incoming/1fp3t0/article66213765.ece/alternates/LANDSCAPE_1200/Yanaimalai_01.jpg" alt="Yaanai Malai"/>
+        <div class="card-body">
+          <span class="tag nature-tag">Nature</span>
+          <h3>Yaanai Malai</h3>
+          <p>Considered a sacred place by the Tamil Jain community. Jain monks lived here during the Pandyan Dynasty. At the top of the hill are caves containing Jain bas relief sculptures of Mahavira, Gomateshwara, and other tirthankaras.</p>
+          <button class="read-more">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAMOUS FESTIVALS -->
+  <section class="blog-section alt-bg" id="festivals">
+    <div class="section-header">
+      <span class="section-badge">Culture</span>
+      <h2>Famous Festivals</h2>
+      <p>Celebrations that bring Madurai alive</p>
+    </div>
+    <div class="blog-grid">
+
+      <div class="card" data-id="float" data-type="festival">
+        <img src="https://th-i.thgim.com/public/incoming/rxk3rd/article66472237.ece/alternates/LANDSCAPE_1200/9864_4_2_2023_20_38_29_4_FLOATTEPPAKULAM_04.JPG" alt="Float Festival"/>
+        <div class="card-body">
+          <span class="tag festival-tag">Festival</span>
+          <h3>Float Festival</h3>
+          <p>Celebrated at Mariamman Teppakulam, featuring beautifully decorated deities floating on the water with music and festivities.</p>
+          <button class="read-more" onclick="openModal('float','festival')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="chithirai" data-type="festival">
+        <img src="https://divineinfoguru.com/wp-content/uploads/2023/04/madurai-Chithirai-festival-2023-1024x683.jpg" alt="Chithirai Festival"/>
+        <div class="card-body">
+          <span class="tag festival-tag">Festival</span>
+          <h3>Chithirai Festival</h3>
+          <p>An annual Tamil Hindu celebration in Madurai during April, associated with the Meenakshi Temple. One of the grandest festivals in Tamil Nadu.</p>
+          <button class="read-more" onclick="openModal('chithirai','festival')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="kalyanam" data-type="festival">
+        <img src="https://static.toiimg.com/thumb/msid-99950400,width-1070,height-580,imgsize-2100200,resizemode-75,overlay-toi_sw,pt-32,y_pad-40/photo.jpg" alt="Meenakshi Kalyanam"/>
+        <div class="card-body">
+          <span class="tag festival-tag">Festival</span>
+          <h3>Meenakshi Kalyanam</h3>
+          <p>The first 15 days of Chithirai mark the coronation of Meenakshi and her divine marriage to Sundareshvara.</p>
+          <button class="read-more" onclick="openModal('kalyanam','festival')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+      <div class="card" data-id="jallikattu" data-type="festival">
+        <img src="https://media.assettype.com/thequint/2020-01/c6d34212-23f9-4652-897f-45c1b41346e9/Jallikattu_5.jpg?auto=format,compress&fmt=webp&format=webp&w=1200&h=900&dpr=1.0" alt="Jallikattu"/>
+        <div class="card-body">
+          <span class="tag festival-tag">Festival</span>
+          <h3>Jallikattu</h3>
+          <p>A traditional bull-taming event practised as part of Pongal celebrations on Mattu Pongal day, occurring annually in January.</p>
+          <button class="read-more" onclick="openModal('jallikattu','festival')">Read More <i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+
+      <!-- USER REVIEWS -->
+      <div class="user-messages-section" id="userMessagesSection">
+        <div class="um-header">
+          <span class="section-badge">Community</span>
+          <h2>Traveller Reviews</h2>
+          <p>See what others are saying about Madurai</p>
+        </div>
+        <div class="um-list" id="umList"></div>
+        <div class="um-empty" id="umEmpty">No messages yet. Be the first to share!</div>
+        <div class="um-footer" id="umFooter">
+          <button class="um-toggle-btn" id="umToggleBtn" onclick="toggleMessages()">Show More <i class="fas fa-chevron-down"></i></button>
+        </div>
+      </div>
+
+      <div class="um-divider"></div>
+
+      <span class="section-badge">Reviews</span>
+      <h2>Share Your Review</h2>
+      <p>Visited Madurai? Share your experience with fellow travellers.</p>
+      <form class="contact-form" id="contactForm" onsubmit="submitMessage(event)">
+        <input type="text" id="contactName" placeholder="Your Name" />
+        <input type="email" id="contactEmail" placeholder="Your Email (optional)" />
+        <textarea id="contactMsg" placeholder="Write your review about Madurai..." rows="4"></textarea>
+        <div class="form-error" id="formError"></div>
+        <button type="submit" class="btn-primary">Submit Review <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+
+      <!-- About -->
+      <div class="footer-col">
+        <div class="footer-brand">🏛️ MaduraiGuide</div>
+        <p class="footer-about">Madurai Travel Guide helps you explore the best places, food, and culture of Madurai — one of India's oldest and most vibrant cities.</p>
+        <div class="footer-socials">
+          <a href="mailto:info@maduraiguide.com" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.instagram.com/madurai_appatakkars/?__pwa=1" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/places/Things-to-do-in-Madurai-India/106076206097781/" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.youtube.com/@Maduraiwaalaa" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="#places"><i class="fas fa-chevron-right"></i> Places</a></li>
+          <li><a href="#food"><i class="fas fa-chevron-right"></i> Food</a></li>
+          <li><a href="#festivals"><i class="fas fa-chevron-right"></i> Festivals</a></li>
+          <li><a href="#contact"><i class="fas fa-chevron-right"></i> Reviews</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fas fa-envelope"></i> info@maduraiguide.com</li>
+          <li><i class="fas fa-map-marker-alt"></i> Madurai, Tamil Nadu, India</li>
+          <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Madurai Guide | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+    <div class="modal" id="modal">
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+      <div class="modal-img-wrap">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- FLOATING CHATBOT BUTTON -->
+  <button class="chat-fab" onclick="toggleChat()" title="Ask AI Guide">
+    <i class="fas fa-robot"></i>
+  </button>
+
+  <!-- CHAT WINDOW -->
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <i class="fas fa-robot"></i>
+        <div>
+          <strong>Madurai AI Guide</strong>
+          <span>Online</span>
+        </div>
+      </div>
+      <button onclick="toggleChat()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="chat-messages" id="messages">
+      <div class="bot-bubble">
+        <i class="fas fa-robot bot-icon"></i>
+        <div class="bot-msg">👋 Hi! I'm your Madurai travel assistant. Ask me about places, food, hotels, or trip planning!</div>
+      </div>
+    </div>
+    <div class="chat-input-area">
+      <input id="input" type="text" placeholder="Ask something about Madurai..." onkeydown="if(event.key==='Enter') sendMessage()"/>
+      <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+{
+  "city": {
+    "name": "Madurai",
+    "nickname": "Thoonga Nagaram",
+    "alias": "Athens of the East",
+    "state": "Tamil Nadu",
+    "river": "Vaigai",
+    "rank_population": "44th in India",
+    "rank_tamil_nadu": "3rd largest city",
+    "history_years": "2500+"
+  },
+
+  "places": [
+    {
+      "id": "p1",
+      "name": "Meenakshi Amman Temple",
+      "type": "Temple",
+      "category": "spiritual",
+      "location": {
+        "address": "Madurai Main, Madurai - 625001",
+        "lat": 9.9195,
+        "lng": 78.1193
+      },
+      "timings": {
+        "morning": "5:00-12:00",
+        "evening": "16:00-22:00"
+      },
+      "entry_fee": "Free (Camera ₹50)",
+      "visit_duration_hr": 2,
+      "popularity": 5,
+      "description": "A marvel of Dravidian architecture dedicated to goddess Meenakshi and her consort Sundareshwarar. One of the Paadal Petra Sthalams revered in Tamil Saiva literature of the 6th-9th century."
+    },
+    {
+      "id": "p2",
+      "name": "Thirumalai Nayakkar Mahal",
+      "type": "Palace",
+      "category": "history",
+      "location": {
+        "address": "Mahal Area, Madurai - 625001",
+        "lat": 9.9146,
+        "lng": 78.1208
+      },
+      "timings": {
+        "general": "9:00-17:00"
+      },
+      "entry_fee": "₹50 (Indians), ₹200 (Foreigners)",
+      "visit_duration_hr": 1.5,
+      "popularity": 4,
+      "description": "A spectacular Indo-Saracenic palace with majestic pillars and stunning domes. The original complex was four times bigger and was considered one of the wonders of the South."
+    },
+    {
+      "id": "p3",
+      "name": "Gandhi Memorial Museum",
+      "type": "Museum",
+      "category": "history",
+      "location": {
+        "address": "Tamukkam Palace, Madurai - 625020",
+        "lat": 9.9281,
+        "lng": 78.1281
+      },
+      "timings": {
+        "general": "10:00-17:00",
+        "closed": "Fridays"
+      },
+      "entry_fee": "Free",
+      "visit_duration_hr": 1.5,
+      "popularity": 4,
+      "description": "Inaugurated by PM Jawaharlal Nehru on 15 April 1959. Preserves the legacy of Mahatma Gandhi including a part of his blood-stained garment. Contains 124 rare photographs depicting various phases of Gandhi's life."
+    },
+    {
+      "id": "p4",
+      "name": "Keeladi",
+      "type": "Archaeological Site",
+      "category": "archaeology",
+      "location": {
+        "address": "Keeladi Village, Sivaganga District",
+        "lat": 9.7667,
+        "lng": 78.7833
+      },
+      "timings": {
+        "general": "9:00-17:00",
+        "closed": "Mondays"
+      },
+      "entry_fee": "₹20 (Indians), ₹100 (Foreigners)",
+      "visit_duration_hr": 1.5,
+      "popularity": 4,
+      "description": "A significant archaeological site revealing insights into the ancient Sangam-era civilization. Excavations uncovered pottery, inscriptions, and urban planning structures dating back to 6th century BCE, indicating a highly advanced and literate society with links to early Tamil culture."
+    },
+    {
+      "id": "p5",
+      "name": "Alagar Kovil",
+      "type": "Temple",
+      "category": "spiritual",
+      "location": {
+        "address": "Alagar Hills, Madurai - 625301",
+        "lat": 9.9902,
+        "lng": 78.2224
+      },
+      "timings": {
+        "morning": "6:00-12:00",
+        "evening": "16:00-20:00"
+      },
+      "entry_fee": "Free",
+      "visit_duration_hr": 2,
+      "popularity": 5,
+      "description": "A famous temple dedicated to Lord Vishnu, known here as Kallazhagar. Nestled amidst the scenic Alagar Hills, renowned for its intricate architecture and serene surroundings. A key site during the annual Chithirai Festival."
+    },
+    {
+      "id": "p6",
+      "name": "Kutladampatti Falls",
+      "type": "Waterfall",
+      "category": "nature",
+      "location": {
+        "address": "Kutladampatti, Vadipatti, Madurai",
+        "lat": 10.0667,
+        "lng": 78.2167
+      },
+      "timings": {
+        "general": "6:00-18:00"
+      },
+      "entry_fee": "₹10 per person",
+      "visit_duration_hr": 1.5,
+      "popularity": 4,
+      "description": "A beautiful waterfall in a reserve forest managed by the Tamil Nadu Forest Department. The water falls from a height of about 27 metres (89 ft). Best visited during and after monsoon season."
+    }
+  ],
+
+  "nature": [
+    {
+      "name": "Vaigai River",
+      "category": "river",
+      "location": "Flows through Madurai city",
+      "origin": "Varusanadu Hills",
+      "passes_through": ["Theni", "Madurai", "Ramanathapuram"],
+      "description": "The lifeline of Madurai. The tranquil Vaigai River flows gracefully through the city and has been central to Madurai's civilization for over 2,500 years."
+    },
+    {
+      "name": "Yaanai Malai",
+      "category": "hill",
+      "location": "Near Madurai city",
+      "significance": "Sacred Jain site",
+      "description": "Considered a sacred place by the Tamil Jain community. Jain monks lived here during the Pandyan Dynasty. At the top of the hill are caves containing Jain bas relief sculptures of Mahavira, Gomateshwara, and other tirthankaras."
+    }
+  ],
+
+  "foods": [
+    {
+      "name": "Jigarthanda",
+      "type": "Drink",
+      "category": "beverage",
+      "description": "A popular, unique, and refreshing drink originating from Madurai. The name literally translates to 'cooling the heart' in Tamil. Made with milk, almond gum, nannari syrup, and ice cream.",
+      "famous_at": "Famous Ice House & Murugan Idli Shop",
+      "price_range": "₹40 - ₹80",
+      "popular_area": "North Chitrai Street & Town Hall Road, Madurai"
+    },
+    {
+      "name": "Bun Parotta",
+      "type": "Street Food",
+      "category": "bread",
+      "description": "A layered, flaky flatbread served with spicy vegetable or meat curry, often accompanied by a dollop of butter or a sprinkle of sugar. A beloved street food staple of Madurai.",
+      "famous_at": "Amma Mess & Hotel Murugan",
+      "price_range": "₹30 - ₹60",
+      "popular_area": "West Masi Street & Anna Nagar, Madurai"
+    },
+    {
+      "name": "Mallipo Idly",
+      "type": "Breakfast",
+      "category": "vegetarian",
+      "description": "A signature dish from Madurai — idly infused with the sweetness of mallipoo, a fragrant syrup made from jaggery and ghee. Soft, fluffy, and uniquely flavored.",
+      "famous_at": "Murugan Idli Shop (All branches)",
+      "price_range": "₹20 - ₹50",
+      "popular_area": "West Masi Street, Madurai"
+    },
+    {
+      "name": "Kari Dosa",
+      "type": "Non-Veg",
+      "category": "non-vegetarian",
+      "description": "A thin, crispy dosa wrapped around a flavorful, spicy mutton or chicken curry. Known for its unique blend of spices and the perfect balance of crispy dosa and juicy curry filling.",
+      "famous_at": "Selvam Kari Dosa & Hotel Aariya Bhavan",
+      "price_range": "₹60 - ₹120",
+      "popular_area": "Bypass Road & Kalavasal, Madurai"
+    },
+    {
+      "name": "Mutton Chukka",
+      "type": "Non-Veg",
+      "category": "non-vegetarian",
+      "description": "A signature Madurai dish. Mutton slow-cooked to tender perfection with a rich blend of spices. Often served with idlis, dosas, or parotta.",
+      "famous_at": "Amma Mess & Pandian Restaurant",
+      "price_range": "₹150 - ₹300",
+      "popular_area": "Dindigul Road & Town Hall Road, Madurai"
+    }
+  ],
+
+  "festivals": [
+    {
+      "name": "Float Festival",
+      "month": "January / February",
+      "duration_days": 2,
+      "location": "Mariamman Teppakulam",
+      "description": "Features beautifully decorated deities of Lord Sundareshwarar and Goddess Meenakshi floating on the large temple tank, accompanied by traditional music and grand festivities. A spectacular visual celebration unique to Madurai."
+    },
+    {
+      "name": "Chithirai Festival",
+      "month": "April",
+      "tamil_month": "Chithirai",
+      "duration_days": 30,
+      "location": "Meenakshi Amman Temple, Madurai",
+      "description": "An annual Tamil Hindu celebration associated with the Meenakshi Temple. One of the grandest and longest festivals in Tamil Nadu, drawing millions of devotees from across the world."
+    },
+    {
+      "name": "Meenakshi Kalyanam",
+      "month": "April",
+      "duration_days": 15,
+      "location": "Meenakshi Amman Temple, Madurai",
+      "description": "The first 15 days of the Chithirai festival mark the coronation of Meenakshi as the divine ruler of Madurai and her celestial marriage to Sundareshvara. The next 15 days celebrate the journey of Kallazhagar from his temple to Meenakshi Amman Temple."
+    },
+    {
+      "name": "Jallikattu",
+      "also_known_as": ["Eru Tazhuvudal", "Manju-virattu"],
+      "month": "January",
+      "occasion": "Mattu Pongal Day",
+      "duration_days": 1,
+      "location": "Alanganallur & Palamedu near Madurai",
+      "description": "A traditional bull-taming event practised as part of Pongal celebrations. A symbol of Tamil pride, culture, and tradition that has been practiced for over 2,000 years."
+    }
+  ],
+
+  "hotels": [
+    {
+      "name": "Heritage Madurai",
+      "type": "Luxury",
+      "location": { "lat": 9.95, "lng": 78.15 },
+      "price": "₹5000+",
+      "rating": 4.5
+    },
+    {
+      "name": "Royal Court",
+      "type": "Mid-range",
+      "location": { "lat": 9.918, "lng": 78.121 },
+      "price": "₹2500-₹4000",
+      "rating": 4.2
+    },
+    {
+      "name": "Hotel Supreme",
+      "type": "Budget",
+      "location": { "lat": 9.919, "lng": 78.111 },
+      "price": "₹1000-₹2000",
+      "rating": 4.0
+    }
+  ],
+
+  "routes": [
+    { "from": "p1", "to": "p2", "travel_min": 15 },
+    { "from": "p2", "to": "p3", "travel_min": 10 },
+    { "from": "p1", "to": "p3", "travel_min": 20 },
+    { "from": "p3", "to": "p5", "travel_min": 35 },
+    { "from": "p1", "to": "p4", "travel_min": 90 },
+    { "from": "p1", "to": "p6", "travel_min": 60 }
+  ],
+
+  "intents": [
+    {
+      "tag": "places_query",
+      "patterns": ["places to visit", "tourist spots", "where to go in Madurai", "best places"],
+      "responses": ["Top places include Meenakshi Temple, Thirumalai Nayakkar Mahal, Gandhi Museum, Keeladi, Alagar Kovil, and Kutladampatti Falls."]
+    },
+    {
+      "tag": "food_query",
+      "patterns": ["what to eat", "famous food", "Madurai food", "best dishes"],
+      "responses": ["Must-try foods: Jigarthanda, Kari Dosa, Bun Parotta, Mallipo Idly, and Mutton Chukka."]
+    },
+    {
+      "tag": "festival_query",
+      "patterns": ["festivals in Madurai", "events", "celebrations", "Chithirai"],
+      "responses": ["Famous festivals: Chithirai Festival, Meenakshi Kalyanam, Float Festival, and Jallikattu."]
+    },
+    {
+      "tag": "nature_query",
+      "patterns": ["nature spots", "scenic places", "river", "waterfall", "Vaigai"],
+      "responses": ["Nature spots include Vaigai River flowing through the city and Yaanai Malai with ancient Jain sculptures."]
+    },
+    {
+      "tag": "hotel_query",
+      "patterns": ["hotels", "where to stay", "accommodation", "stay in Madurai"],
+      "responses": ["Hotels: Heritage Madurai (Luxury ₹5000+), Royal Court (Mid-range ₹2500-₹4000), Hotel Supreme (Budget ₹1000-₹2000)."]
+    },
+    {
+      "tag": "plan_trip",
+      "patterns": ["plan my trip", "I have few hours", "schedule for Madurai", "itinerary"],
+      "responses": ["Tell me your available time and preference (spiritual, history, food, nature) and I'll suggest the best plan!"]
+    }
+  ]
+}
